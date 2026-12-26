@@ -2,7 +2,7 @@
 
 This is a simple automation tool built with Python and Selenium to visit `guns.lol` profiles. It features a dynamic proxy system that refreshes every 5 minutes to ensure views come from different IP addresses.
 
-## ✨ Features
+## ✨ !Features
 - **Dynamic Proxy Support:** Automatically fetches the latest IP list via the `proxyscrape` API.
 - **Auto-Refresh:** Updates the proxy pool every 5 minutes to bypass basic rate limits.
 - **User-Friendly:** Easily specify the target profile directly through the terminal.
